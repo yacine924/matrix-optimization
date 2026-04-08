@@ -18,10 +18,10 @@ Goal: analyze performance, complexity, and scalability.
 
 ## 🏗️ Architecture
 
-```text
+
 Instances Generator → Algorithms → Results → Analysis
 
-## 🚀 Quick Start
+## 🚀 Quick Start 
 
 ```bash
 # Compile
@@ -32,6 +32,8 @@ gcc -Wall solve_dp.c -o solve_dp.exe
 
 # Run
 ./solve_dp.exe gen_instances.txt output.txt
+```
+---
 
 ## 🛠️ Technologies
 
